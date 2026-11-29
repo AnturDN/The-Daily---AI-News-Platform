@@ -87,6 +87,7 @@ async function callGroq(article, key, model) {
       'Content-Type': 'application/json',
       Authorization: `Bearer ${key}`,
     },
+    
     body: JSON.stringify({
       model,
       temperature: 0.3,
