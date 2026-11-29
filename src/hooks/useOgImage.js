@@ -8,6 +8,7 @@ import { lookupOgImage } from '../api/rssApi';
  * The resolved image is keyed by article URL, so switching articles can
  * never leak the previous one's photo.
  */
+
 export default function useOgImage(article) {
   const url = article?.url || null;
   const feedImage = article?.image || null;
