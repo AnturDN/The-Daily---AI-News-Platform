@@ -28,6 +28,7 @@ const BROWSER_HEADERS = {
 };
 
 // Check private and reserved IPv4 addresses.
+
 function isPrivateIPv4(ip) {
   const parts = ip.split('.').map(Number);
 
