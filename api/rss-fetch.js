@@ -50,6 +50,7 @@ function validFeed(url, initial = false) {
 }
 
 /* One clean media type + optional charset — never a passthrough. */
+
 function cleanContentType(raw) {
   const type = /^([a-z]+\/[a-z0-9.+-]+)/i.exec(String(raw || '').trim());
 
