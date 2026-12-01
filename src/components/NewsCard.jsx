@@ -21,6 +21,7 @@ export default function NewsCard({ article, isBookmarked, isRead, toggleBookmark
           strokeWidth={1.5}
           className={isBookmarked ? 'fill-accent text-accent' : 'text-ink-2'}
         />
+        
       </button>
 
       <div onClick={() => onArticleClick(article)} className="cursor-pointer">
