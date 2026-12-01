@@ -15,6 +15,7 @@ export default function NewsSection({
   const sentinelRef = useRef(null);
   const autoLoad = !showBookmarks && !loading && !error && !noMore;
   const retryButton = (
+    
     <button
       onClick={onForceRetry}
       className="h-8 px-3 rounded-md text-[13px] font-medium text-ink-3 hover:text-accent hover:bg-raised transition-colors inline-flex items-center gap-1.5"
