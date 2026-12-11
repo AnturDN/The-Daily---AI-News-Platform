@@ -83,7 +83,7 @@ export default function App() {
     setPrevFilters({ searchQuery, activeCategory, dateFilter, country, language, refreshKey });
     setPage(1);
     setNoMore(false);
-    setLoading(true); // the skeleton takes the grid at once — no ghost grid for the scroll sentinel
+    setLoading(true);
   }
 
   const readSet = useMemo(() => new Set(readArticles.map((r) => r.url)), [readArticles]);
