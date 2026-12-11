@@ -342,7 +342,7 @@ export default function App() {
         await navigator.share(shareData);
         return;
       } catch (err) {
-        if (err.name === 'AbortError') return; // the reader changed their mind
+        if (err.name === 'AbortError') return;
       }
     }
     try {
