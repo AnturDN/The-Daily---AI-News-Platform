@@ -70,9 +70,6 @@ export default function App() {
   const [quotaBlocked, setQuotaBlocked] = useState(() => gnewsQuotaActive());
 
   const categories = ['general', 'world', 'technology', 'business', 'science', 'sports'];
-
-  /* নতুন সার্চ, ক্যাটাগরি, ডেট বা edition বদলালে পেজ ১ এ ফেরানো (render-time reset —
-     এটা effect-এ setState করার চেয়ে React-এর recommended প্যাটার্ন এবং দ্রুত) */
   
   const [prevFilters, setPrevFilters] = useState({ searchQuery, activeCategory, dateFilter, country, language, refreshKey });
   if (
