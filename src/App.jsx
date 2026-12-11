@@ -88,13 +88,13 @@ export default function App() {
 
   const readSet = useMemo(() => new Set(readArticles.map((r) => r.url)), [readArticles]);
 
-  /* what the grid shows: bookmarks, or the feed minus hidden read articles, sorted */
   const visibleList = useMemo(() => {
     if (showBookmarks) {
       return [...bookmarks].sort(
         (a, b) => new Date(b.savedAt || b.publishedAt) - new Date(a.savedAt || a.publishedAt),
       );
     }
+    
     let list = hideRead ? news.filter((a) => !readSet.has(a.url)) : news;
     if (sortBy === 'newest') {
       list = [...list].sort((a, b) => new Date(b.publishedAt) - new Date(a.publishedAt));
@@ -173,7 +173,7 @@ export default function App() {
             : [];
           if (!fresh.length) return false;
           setNews(fresh);
-          setNoMore(true); // there is no page 2 while the quota rests
+          setNoMore(true);
           setError(`${notice} — these are the headlines from your last visit (${formatTime(new Date(cached.ts).toISOString())}). Saved articles and AI summaries still work.`);
           return true;
         };
