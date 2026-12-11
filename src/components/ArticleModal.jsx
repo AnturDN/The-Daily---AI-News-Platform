@@ -71,6 +71,7 @@ export default function ArticleModal({
       if (e.key === 'b') { onToggleBookmark(article); return; }
       if (e.key === 's') { onShare(article); }
     };
+    
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
     // eslint-disable-next-line react-hooks/exhaustive-deps -- handlers rebind per state via deps below
@@ -83,7 +84,6 @@ export default function ArticleModal({
     setProgress(max > 0 ? Math.min(1, el.scrollTop / max) : 0);
   };
 
- 
   useEffect(() => {
     const controller = new AbortController();
 
