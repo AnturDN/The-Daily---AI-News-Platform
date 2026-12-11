@@ -6,7 +6,6 @@ const API_KEY = import.meta.env.VITE_GNEWS_API_KEY;
 const BASE_URL = 'https://gnews.io/api/v4';
 const MAX_PER_PAGE = 10; // GNews free plan allows a maximum of 10 articles per request
 
-
 export const COUNTRIES = [
   { code: 'any', label: 'Worldwide' },
   { code: 'bd', label: 'Bangladesh' },
@@ -65,6 +64,7 @@ export const LANGUAGES = [
  * Returns a '&from=YYYY-MM-DD' query fragment for the given date filter.
  * The /search endpoint supports the `from` parameter; /top-headlines does not.
  */
+
 function fromDateParam(dateFilter) {
   if (dateFilter === 'today') {
     return `&from=${new Date(Date.now() - 86400000).toISOString().split('T')[0]}`;
