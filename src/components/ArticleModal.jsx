@@ -23,7 +23,7 @@ export default function ArticleModal({
   
   const [aiSummary, setAiSummary] = useState(null);
   const [aiLoading, setAiLoading] = useState(false);
-  const [aiError, setAiError] = useState(null); // { kind, message } — never a raw provider string
+  const [aiError, setAiError] = useState(null);
   const [aiFromCache, setAiFromCache] = useState(false);
   const [aiAttempt, setAiAttempt] = useState(0);
   const [progress, setProgress] = useState(0);
