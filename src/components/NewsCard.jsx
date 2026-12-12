@@ -36,6 +36,7 @@ export default function NewsCard({ article, isBookmarked, isRead, toggleBookmark
               className="w-full h-full object-cover transition-opacity duration-150 group-hover:opacity-90"
               onError={() => setImgBroken(true)}
             />
+      
           ) : (
             <div className="w-full h-full grid place-items-center bg-raised">
               <span className="font-serif text-5xl text-ink-3/50 select-none">{monogram}</span>
