@@ -43,6 +43,7 @@ export default function NewsCard({ article, isBookmarked, isRead, toggleBookmark
             </div>
           )}
         </div>
+        
         <p className="font-mono text-xs text-ink-3 mb-2">
           {article.source?.name || 'Unknown source'} · {formatTime(article.publishedAt)} · {readingTime(article)} min{isRead ? ' · read' : ''}
         </p>
