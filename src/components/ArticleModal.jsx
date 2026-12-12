@@ -43,8 +43,6 @@ export default function ArticleModal({
     return () => { document.body.style.overflow = 'unset'; };
   }, []);
 
-  // A different article: reset the progress and the summary (render-time
-  // adjust), then let the effects below handle the external systems.
   const [prevArticle, setPrevArticle] = useState(article);
   if (article !== prevArticle) {
     setPrevArticle(article);
