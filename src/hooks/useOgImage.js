@@ -14,7 +14,6 @@ export default function useOgImage(article) {
       .catch(() => { /* the monogram holds the card */ });
     return () => { dead = true; };
   }, [url, feedImage]);
-
   
   const ogImage = resolved && resolved.url === url ? resolved.img : null;
   return feedImage || ogImage;
