@@ -46,7 +46,6 @@ export default function App() {
   const [page, setPage] = useState(1);
   const [dateFilter, setDateFilter] = useState('all');
   const [refreshKey, setRefreshKey] = useState(0);
-
  
   const [country, setCountry] = useState(() => localStorage.getItem('edition-country') || 'any');
   const [language, setLanguage] = useState(() => localStorage.getItem('edition-lang') || 'en');
