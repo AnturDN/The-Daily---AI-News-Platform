@@ -12,7 +12,7 @@ import { lookupOgImage } from '../api/rssApi';
 export default function useOgImage(article) {
   const url = article?.url || null;
   const feedImage = article?.image || null;
-  const [resolved, setResolved] = useState(null); // { url, img }
+  const [resolved, setResolved] = useState(null);
 
   useEffect(() => {
     let dead = false;
