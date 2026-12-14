@@ -12,6 +12,7 @@ export default function Header({
   onRefresh, loading,
   trending, searchHistory,
 }) {
+  
   const selectClass =
     'h-8 bg-raised rounded-md px-2 text-[13px] text-ink-2 outline-none cursor-pointer hover:bg-surface transition-colors max-w-[10rem]';
 
