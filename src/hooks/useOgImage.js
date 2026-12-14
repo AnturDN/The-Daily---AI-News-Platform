@@ -1,7 +1,6 @@
 import { useState, useEffect } from 'react';
 import { lookupOgImage } from '../api/rssApi';
 
-
 export default function useOgImage(article) {
   const url = article?.url || null;
   const feedImage = article?.image || null;
