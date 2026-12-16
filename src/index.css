@@ -3,11 +3,7 @@
 /* Tailwind v4: class-based dark mode strategy */
 @custom-variant dark (&:where(.dark, .dark *));
 
-/*
-  Design tokens — unslop process, "newsroom" direction.
-  One warm neutral ramp (paper by day, ink by night), three text roles,
-  one accent (the paper's red). Values from the unslop token set.
-*/
+
 :root {
   --bg: #f7f4ee;    
   --surface: #fdfbf7;     
