@@ -79,7 +79,7 @@ body {
   animation: rise-in 200ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-/* Toast: same curve again, from below */
+
 @keyframes toast-in {
   from { transform: translateY(8px); opacity: 0; }
   to { transform: translateY(0); opacity: 1; }
