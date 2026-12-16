@@ -19,7 +19,7 @@
 .dark {
   --bg: #161513;          /* page — warm charcoal */
   --surface: #1c1a18;     /* card / sheet */
-  --raised: #262421;      /* inputs, hover rows, chips */
+  --raised: #262421;      
   --text-1: #efe9de;
   --text-2: #aaa398;
   --text-3: #8a847a;
