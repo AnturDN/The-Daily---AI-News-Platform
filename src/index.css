@@ -3,7 +3,6 @@
 /* Tailwind v4: class-based dark mode strategy */
 @custom-variant dark (&:where(.dark, .dark *));
 
-
 :root {
   --bg: #f7f4ee;    
   --surface: #fdfbf7;     
