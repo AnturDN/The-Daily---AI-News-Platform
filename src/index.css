@@ -25,7 +25,7 @@
   --text-2: #aaa398;
   --text-3: #8a847a;
   --hairline: rgb(239 233 222 / 0.08);
-  --accent: #ee4d4d;      /* red, ~4.9:1 on charcoal */
+  --accent: #ee4d4d;     
   --accent-strong: #ef4444;
   --on-accent: #161513;
 }
