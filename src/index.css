@@ -9,9 +9,9 @@
   one accent (the paper's red). Values from the unslop token set.
 */
 :root {
-  --bg: #f7f4ee;          /* page — warm paper */
-  --surface: #fdfbf7;     /* card / sheet */
-  --raised: #efe9df;      /* inputs, hover rows, chips */
+  --bg: #f7f4ee;    
+  --surface: #fdfbf7;     
+  --raised: #efe9df;    
   --text-1: #1f1b16;      /* primary text — ink */
   --text-2: #5e554a;      /* secondary text */
   --text-3: #7b7266;      /* muted text, meta */
