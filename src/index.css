@@ -1,6 +1,4 @@
 @import "tailwindcss";
-
-/* Tailwind v4: class-based dark mode strategy */
 @custom-variant dark (&:where(.dark, .dark *));
 
 :root {
