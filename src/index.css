@@ -12,9 +12,9 @@
   --bg: #f7f4ee;    
   --surface: #fdfbf7;     
   --raised: #efe9df;    
-  --text-1: #1f1b16;      /* primary text — ink */
-  --text-2: #5e554a;      /* secondary text */
-  --text-3: #7b7266;      /* muted text, meta */
+  --text-1: #1f1b16;     
+  --text-2: #5e554a;      
+  --text-3: #7b7266;   
   --hairline: rgb(31 27 22 / 0.1);
   --accent: #b91c1c;      /* interactive red, 5.5:1 on paper */
   --accent-strong: #c93535; /* masthead period, one vivid use */
