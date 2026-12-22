@@ -30,6 +30,7 @@ export default function NewsSection({
      so a page that leaves the sentinel already in view loads the next one
      without waiting for another scroll, and one pushed far below the fold
      waits for the reader like before. */
+  
   useEffect(() => {
     const node = sentinelRef.current;
     if (!node || !autoLoad || typeof IntersectionObserver === 'undefined') return;
