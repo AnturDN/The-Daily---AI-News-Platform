@@ -24,12 +24,6 @@ export default function NewsSection({
     </button>
   );
 
-  // When the sentinel slides into view, bring on the next page by itself.
-  /* The observer is re-created after every page of news lands (news.length in
-     the deps): a fresh observe() re-checks the sentinel's position immediately,
-     so a page that leaves the sentinel already in view loads the next one
-     without waiting for another scroll, and one pushed far below the fold
-     waits for the reader like before. */
   
   useEffect(() => {
     const node = sentinelRef.current;
