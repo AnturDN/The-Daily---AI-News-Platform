@@ -8,10 +8,6 @@ import {
   readSummaryCache, writeSummaryCache,
 } from '../api/aiSummary';
 
-/* The summary itself is served by the same-origin /api/ai-summary relay —
-   the Groq and Gemini keys live server-side (Vercel Environment Variables),
-   never in the browser bundle. */
-
 const actionBtn =
   'h-8 px-2 rounded-md text-[13px] font-medium text-ink-2 hover:bg-raised hover:text-ink transition-colors inline-flex items-center gap-1.5';
 
