@@ -31,7 +31,6 @@ export default function ArticleModal({
   const canPrev = index > 0;
   const canNext = index !== -1 && index < articles.length - 1;
 
-  // Lock page scroll while the sheet is open.
   useEffect(() => {
     document.body.style.overflow = 'hidden';
     return () => { document.body.style.overflow = 'unset'; };
