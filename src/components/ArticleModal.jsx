@@ -40,7 +40,7 @@ export default function ArticleModal({
   if (article !== prevArticle) {
     setPrevArticle(article);
     setProgress(0);
-    setAiSummary(null); // the old article's summary must not bleed into the new one
+    setAiSummary(null);
     setAiError(null);
     setAiFromCache(false);
   }
