@@ -24,7 +24,6 @@ export default function NewsSection({
     </button>
   );
 
-  
   useEffect(() => {
     const node = sentinelRef.current;
     if (!node || !autoLoad || typeof IntersectionObserver === 'undefined') return;
